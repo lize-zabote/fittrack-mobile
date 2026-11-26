@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Acesso a API REST -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Opcional, pedida em tempo de execucao: enviar um treino por e-mail a um contato -->
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+
+    <application
+        android:name=".FitTrackApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FitTrack">
+
+        <activity android:name=".ui.publico.SplashActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ui.publico.LoginActivity" android:exported="false" />
+        <activity android:name=".ui.publico.CadastroActivity" android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.publico.TermosActivity" android:exported="false" />
+
+        <activity android:name=".ui.principal.MainActivity" android:exported="false" />
+
+        <!-- Os cartões de exercício são criados por código; sem recriar a tela ao girar, nada se perde -->
+        <activity android:name=".ui.treino.TreinoFormActivity" android:exported="false"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.treino.TreinoDetalheActivity" android:exported="false" />
+        <activity android:name=".ui.meta.MetaFormActivity" android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.meta.MetaDetalheActivity" android:exported="false" />
+    </application>
+</manifest>

@@ -1,0 +1,27 @@
+# macOS / IDE
+.DS_Store
+.idea/
+*.iml
+.vscode/
+
+# Back-end
+backend/target/
+backend/data/
+*.log
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/captures/
+*.apk
+*.aab
+
+# Segredos
+.env
+*.jks
+*.keystore
+
+# Python
+__pycache__/

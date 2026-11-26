@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Identidade visual do FitTrack (docs/05-interface.md, item 4) -->
+    <color name="fit_primaria">#A8D5BA</color>
+    <color name="fit_clara">#CFE8D8</color>
+    <color name="fit_verde_escuro">#2F5640</color>
+    <color name="fit_destaque">#F7CDB0</color>
+    <color name="fit_admin">#C8C8EE</color>
+    <color name="fit_texto">#2E3D35</color>
+    <color name="fit_texto_suave">#4F6257</color>
+    <color name="fit_fundo">#F6FAF7</color>
+    <color name="fit_contorno">#6B8074</color>
+    <color name="fit_divisor">#D5E3DA</color>
+    <color name="fit_erro">#B3261E</color>
+    <color name="white">#FFFFFF</color>
+</resources>

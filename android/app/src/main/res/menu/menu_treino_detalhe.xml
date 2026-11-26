@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/acao_compartilhar" android:icon="@drawable/ic_compartilhar"
+        android:title="@string/acao_compartilhar" app:showAsAction="ifRoom" />
+    <item android:id="@+id/acao_editar" android:icon="@drawable/ic_editar"
+        android:title="@string/acao_editar" app:showAsAction="ifRoom" />
+    <item android:id="@+id/acao_contato" android:title="@string/acao_enviar_contato" app:showAsAction="never" />
+    <item android:id="@+id/acao_agenda" android:icon="@drawable/ic_calendario"
+        android:title="@string/acao_adicionar_agenda" app:showAsAction="never" />
+    <item android:id="@+id/acao_realizado" android:title="@string/acao_marcar_realizado" app:showAsAction="never" />
+    <item android:id="@+id/acao_excluir" android:title="@string/acao_excluir" app:showAsAction="never" />
+</menu>

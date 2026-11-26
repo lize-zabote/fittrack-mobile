@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="gutter">16dp</dimen>
+    <dimen name="margem_conteudo">16dp</dimen>
+    <dimen name="espaco_s">8dp</dimen>
+    <dimen name="espaco_m">12dp</dimen>
+    <dimen name="espaco_l">24dp</dimen>
+    <dimen name="alvo_toque">48dp</dimen>
+    <integer name="colunas_indicadores">2</integer>
+</resources>

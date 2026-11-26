@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/acao_editar" android:icon="@drawable/ic_editar"
+        android:title="@string/acao_editar" app:showAsAction="ifRoom" />
+    <item android:id="@+id/acao_cancelar_meta" android:title="@string/acao_cancelar_meta" app:showAsAction="never" />
+    <item android:id="@+id/acao_excluir" android:title="@string/acao_excluir" app:showAsAction="never" />
+</menu>
