@@ -96,4 +96,4 @@ ou use o IP do computador na mesma rede Wi-Fi: `-PapiBaseUrl=http://192.168.x.x:
 
 - Código: este repositório (`backend/` e `android/`).
 - Documentação: este arquivo e o [documento do projeto](docs/fittrack-mobile.pdf).
-- Vídeo de demonstração: _(inserir link)_
+- Vídeo de demonstração: <https://drive.google.com/file/d/1i1YnUKtW-VIaXqE11fS1r6aXKd27OJRa/view?usp=sharing>
