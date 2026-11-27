@@ -306,7 +306,12 @@ public class TreinoDetalheActivity extends BaseActivity {
     }
 
     private void enviarEmail(String email) {
-        Intent intent = new Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:" + email));
+        // o Gmail ignora os extras, então vai tudo no mailto
+        String endereco = "mailto:" + Uri.encode(email)
+                + "?subject=" + Uri.encode(atual.titulo)
+                + "&body=" + Uri.encode(textoDoTreino());
+        Intent intent = new Intent(Intent.ACTION_SENDTO, Uri.parse(endereco));
+        intent.putExtra(Intent.EXTRA_EMAIL, new String[]{email});
         intent.putExtra(Intent.EXTRA_SUBJECT, atual.titulo);
         intent.putExtra(Intent.EXTRA_TEXT, textoDoTreino());
         try {
